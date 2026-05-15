@@ -1,7 +1,3 @@
-//Arrow Function 
-// function add () {}
-// const add = function (){}
-
 let firstNumber = 3;
 let secondNumber = 5;
 
